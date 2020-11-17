@@ -17,7 +17,6 @@ Content-Type: application/json
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
 | -------------------------- | --------------------------- | ------- | ------------- |
-| id         | user 인덱스                | int  |               |
 | email         | 이메일                  | String  |               |
 | userName         |  이름                 | String  |               |
 | password       | 해싱된 비밀번호                  | String  |               |
@@ -29,11 +28,9 @@ Content-Type: application/json
     "success": true,
     "message": "회원 가입 성공.",
     "data": {
-        "id": 2,
         "email": "dudgns4tp@naver.com",
         "password": "+4x9KTlP9sRwau8M/Czkiw2txbDKZJ+z0nEJf4GV18Sr/ePEMr7NYNz2d/h5dlqa2y1DSb7y2hdPJGQTFMwWOw==",
-        "userName": "영훈",
-        "salt": "XqXY6ulbnVtSVbu56/qeQ7Kn1K9+UCW8Ufm3E8MfhjR1uoOIipB3DT2G6/LeGvGEBmjljkr2Env9uKlplX3C0Q=="
+        "userName": "영훈"
     }
 }
 ```
