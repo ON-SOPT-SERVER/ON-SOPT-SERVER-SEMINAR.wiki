@@ -1,4 +1,4 @@
-# baseURI: 15.164.83.210:3000
+# baseURI: http://15.164.83.210:3000
 
 ### API 명세서 예시
 * [POST - 명세서 예시 (영훈) ](https://github.com/placepic/placepic_server/wiki/%EC%98%88%EC%8B%9C)
