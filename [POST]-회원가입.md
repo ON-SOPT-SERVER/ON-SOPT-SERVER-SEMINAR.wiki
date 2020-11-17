@@ -2,7 +2,7 @@
 
 | 메소드 | 경로                 | 짧은 설명                 |
 | ------ | -------------------- | ------------------------- |
-| POST    | /users/signup/ | 회원가입 기능 |
+| POST    | /users/signup | 회원가입 기능 |
 ### 요청 헤더
 ```json
 Content-Type: application/json
