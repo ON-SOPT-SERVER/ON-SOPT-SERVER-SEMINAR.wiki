@@ -17,7 +17,6 @@ Content-Type: application/json
 ### 응답 바디
 | key                        | 설명                        | 타입    | 비고          |
 | -------------------------- | --------------------------- | ------- | ------------- |
-| id         | user 인덱스                | int  |               |
 | email         | 이메일                  | String  |               |
 | userName         |  이름                 | String  |               |
 | password       | 해싱된 비밀번호                  | String  |               |
