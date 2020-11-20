@@ -21,7 +21,7 @@ Content-Type: application/json
 | userName         |  이름                 | String  |               |
 | password       | 해싱된 비밀번호                  | String  |               |
 
-클라이언트 파트 세미나를 위해 password 정보도 같이 제공합니다만, password는 절대 노출시키면 안돼요!~
+**클라이언트 파트 세미나를 위해 password 정보도 같이 제공합니다만, password는 절대 노출시키면 안돼요!~**
 
 #### 성공
 ```json
